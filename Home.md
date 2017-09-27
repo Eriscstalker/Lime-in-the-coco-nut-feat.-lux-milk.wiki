@@ -24,4 +24,4 @@ Make the Coconut Syrup. Bring 1 part water and 1 part coconut sugar to a boil an
 
 To make the cocktail, begin building in a shaker tin the almond milk, vodka, lime juice, and coconut syrup. Do not add ice, but shake the ingredients for about 30 seconds to create a frothy drink. Pour over ice and top with toasted coconut and lime zest.
 
-Serving Size: 1 Moscow Mule Copper Mug
+Serving Size: 1 [Moscow Mule Copper Mug](https://www.coppermugs.com/)
